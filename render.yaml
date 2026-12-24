@@ -1,0 +1,23 @@
+# Blueprint do Render — plano FREE (o serviço dorme após ~15 min sem acesso).
+# O banco é o Postgres free do Neon (o Postgres free do Render expira em 30 dias).
+# DATABASE_URL é preenchido no painel do Render; nunca neste arquivo.
+services:
+  - type: web
+    name: dica-a-dica
+    runtime: python
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: ./build.sh
+    startCommand: python manage.py migrate --noinput && python manage.py seed_cards && gunicorn config.wsgi --bind 0.0.0.0:$PORT --workers 2 --timeout 60
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DJANGO_DEBUG
+        value: "false"
+      - key: DJANGO_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false

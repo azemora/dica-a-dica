@@ -1,0 +1,203 @@
+{
+  "categories": [
+    {
+      "name": "Pessoa",
+      "emoji": "🧑",
+      "cards": [
+        {
+          "answer": "Santos Dumont",
+          "aliases": ["Alberto Santos Dumont", "Santos-Dumont"],
+          "clues": [
+            "Nasci em Minas Gerais, em 1873.",
+            "Passei boa parte da vida morando em Paris.",
+            "Ajudei a popularizar o relógio de pulso.",
+            "Em 1901, contornei a Torre Eiffel a bordo de um dirigível.",
+            "Criei o Demoiselle, um dos primeiros aviões leves.",
+            "Uma cidade mineira leva o meu nome.",
+            "O aeroporto central do Rio de Janeiro também leva o meu nome.",
+            "Em 1906, voei em Paris com o 14-Bis.",
+            "No Brasil, sou chamado de Pai da Aviação."
+          ]
+        },
+        {
+          "answer": "Albert Einstein",
+          "aliases": ["Einstein"],
+          "clues": [
+            "Nasci em Ulm, na Alemanha, em 1879.",
+            "Trabalhei num escritório de patentes em Berna.",
+            "Toquei violino durante toda a vida.",
+            "Visitei o Brasil em 1925.",
+            "Fui convidado para presidir Israel e recusei.",
+            "Ganhei o Nobel de Física pelo efeito fotoelétrico.",
+            "Há um elemento químico batizado em minha homenagem.",
+            "Uma foto minha mostrando a língua ficou famosa.",
+            "Criei a teoria da relatividade.",
+            "Sou o autor da fórmula E = mc²."
+          ]
+        },
+        {
+          "answer": "Machado de Assis",
+          "aliases": ["Joaquim Maria Machado de Assis", "Machado"],
+          "clues": [
+            "Nasci no Morro do Livramento, no Rio de Janeiro, em 1839.",
+            "Trabalhei como tipógrafo e revisor quando jovem.",
+            "Fui funcionário público durante boa parte da vida.",
+            "Escrevi o conto O Alienista.",
+            "Fui o primeiro presidente da Academia Brasileira de Letras.",
+            "Escrevi Quincas Borba.",
+            "Um dos meus narradores é um defunto autor: Brás Cubas.",
+            "Até hoje se discute se Capitu traiu Bentinho.",
+            "Escrevi Dom Casmurro."
+          ]
+        },
+        {
+          "answer": "Marie Curie",
+          "aliases": ["Curie", "Maria Sklodowska", "Marie Sklodowska-Curie", "Madame Curie"],
+          "clues": [
+            "Nasci em Varsóvia, em 1867.",
+            "Estudei na Sorbonne, em Paris.",
+            "Fui a primeira mulher a lecionar como professora na Sorbonne.",
+            "Meu marido, Pierre, dividiu comigo um prêmio em 1903.",
+            "Descobri dois elementos químicos.",
+            "Um deles leva o nome do meu país natal: o polônio.",
+            "O outro é o rádio.",
+            "Fui a primeira pessoa a ganhar dois prêmios Nobel.",
+            "Sou um símbolo do estudo da radioatividade."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lugar",
+      "emoji": "📍",
+      "cards": [
+        {
+          "answer": "Cristo Redentor",
+          "aliases": ["Cristo", "Corcovado"],
+          "clues": [
+            "Fui inaugurado em 1931.",
+            "O engenheiro Heitor da Silva Costa me projetou.",
+            "Sou de concreto armado, revestido de pedra-sabão.",
+            "O escultor francês Paul Landowski participou da minha criação.",
+            "Fico dentro do Parque Nacional da Tijuca.",
+            "Tenho cerca de 30 metros de altura, sem contar o pedestal.",
+            "Em 2007, fui eleito uma das Novas Sete Maravilhas do Mundo.",
+            "Fico no alto do morro do Corcovado.",
+            "Sou uma estátua de braços abertos sobre o Rio de Janeiro."
+          ]
+        },
+        {
+          "answer": "Torre Eiffel",
+          "aliases": ["Eiffel", "Tour Eiffel"],
+          "clues": [
+            "Fui construída para a Exposição Universal de 1889.",
+            "Na época, vários artistas protestaram contra mim.",
+            "Era para eu durar apenas 20 anos.",
+            "Sobrevivi por ser útil como antena de rádio.",
+            "Sou feita de ferro.",
+            "Fui a estrutura mais alta do mundo até 1930.",
+            "Levo o nome do engenheiro cuja empresa me construiu.",
+            "Fico às margens do rio Sena.",
+            "Sou o principal símbolo de Paris."
+          ]
+        },
+        {
+          "answer": "Amazônia",
+          "aliases": ["Floresta Amazônica", "Amazonia", "Floresta Amazonica"],
+          "clues": [
+            "Estou presente em nove países.",
+            "Abrigo uma parte enorme da biodiversidade do planeta.",
+            "Perto de Manaus, dois rios correm lado a lado sem se misturar.",
+            "O boto-cor-de-rosa vive nas minhas águas.",
+            "A vitória-régia é uma das minhas plantas mais conhecidas.",
+            "Sou cortada pelo rio com o maior volume de água do mundo.",
+            "Às vezes me chamam de pulmão do mundo.",
+            "Sou a maior floresta tropical do planeta."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Coisa",
+      "emoji": "📦",
+      "cards": [
+        {
+          "answer": "Relógio",
+          "aliases": ["Relogio"],
+          "clues": [
+            "Minhas versões antigas funcionavam com sol, água ou areia.",
+            "Posso ser de parede, de bolso ou de pulso.",
+            "Algumas versões minhas são atômicas.",
+            "Muita gente me usa no braço.",
+            "Posso ter ponteiros ou números digitais.",
+            "O despertador é um tipo de mim.",
+            "Faço tique-taque.",
+            "Mostro as horas."
+          ]
+        },
+        {
+          "answer": "Guarda-chuva",
+          "aliases": ["Guarda chuva", "Sombrinha", "Guarda-sol"],
+          "clues": [
+            "Já fui sinal de status entre a nobreza.",
+            "Tenho varetas de metal.",
+            "Costumo ser esquecido em ônibus e restaurantes.",
+            "Ventos fortes me deixam virado do avesso.",
+            "Abrir-me dentro de casa dá azar, segundo a superstição.",
+            "Posso ser dobrável.",
+            "Sou aberto quando o céu fecha.",
+            "Protejo você da chuva."
+          ]
+        },
+        {
+          "answer": "Bicicleta",
+          "aliases": ["Bike"],
+          "clues": [
+            "Uma das minhas primeiras versões, do século 19, nem tinha pedais.",
+            "Há uma versão minha com uma roda dianteira enorme.",
+            "Sou meio de transporte sem emitir poluentes.",
+            "Tenho corrente, coroa e catraca.",
+            "A Tour de France é minha competição mais famosa.",
+            "Rodinhas laterais ajudam quem está aprendendo a me usar.",
+            "Tenho guidão e pedais.",
+            "Ando sobre duas rodas, movida pela força das pernas."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Animal",
+      "emoji": "🐾",
+      "cards": [
+        {
+          "answer": "Onça-pintada",
+          "aliases": ["Onça", "Onca pintada", "Onca", "Jaguar"],
+          "clues": [
+            "Sou o maior felino das Américas.",
+            "Ao contrário de muitos felinos, gosto de nadar.",
+            "Tenho uma das mordidas mais fortes entre os felinos.",
+            "Vivo na Amazônia e no Pantanal.",
+            "Existe uma versão minha toda preta, chamada de onça-preta.",
+            "Estou na nota de 50 reais.",
+            "Minhas manchas parecem rosetas.",
+            "Sou uma onça com o corpo pintado."
+          ]
+        },
+        {
+          "answer": "Pinguim",
+          "aliases": ["Pinguins", "Pingüim"],
+          "clues": [
+            "Alguns de nós chegam ao litoral brasileiro no inverno, levados pelas correntes.",
+            "O macho de uma das minhas espécies choca o ovo sobre os pés.",
+            "Tenho asas, mas elas funcionam como nadadeiras.",
+            "Ando de um jeito desajeitado em terra.",
+            "Sou uma ave que não voa.",
+            "Pareço estar usando um fraque.",
+            "A maioria das minhas espécies vive no Hemisfério Sul, muitas na Antártida.",
+            "Sou preto e branco e adoro o frio."
+          ]
+        }
+      ]
+    }
+  ]
+}

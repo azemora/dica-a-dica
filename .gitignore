@@ -1,0 +1,34 @@
+# ---- Segredos: NUNCA versionar (ver regras.md) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+credentials*.json
+service-account*.json
+secrets/
+.claude/settings.local.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- Django ----
+staticfiles/
+media/
+db.sqlite3
+*.log
+
+# ---- Editor / SO ----
+.vscode/
+.idea/
+.DS_Store

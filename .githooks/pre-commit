@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# Hook do repositório: bloqueia commit de .env e de segredos óbvios.
+# Ativar uma vez por clone:  git config core.hooksPath .githooks
+set -euo pipefail
+fail=0
+staged=$(git diff --cached --name-only --diff-filter=ACMR)
+
+for f in $staged; do
+  case "$f" in
+    .env.example) ;;
+    .env|.env.*|*/.env|*/.env.*|*.pem|*.key|*.p12|*.keystore|*.jks|credentials*.json|service-account*.json|.claude/settings.local.json)
+      echo "BLOQUEADO: '$f' é arquivo de segredo e não pode ser commitado (ver regras.md)."; fail=1 ;;
+  esac
+done
+
+pattern='(sk-[A-Za-z0-9_-]{20,}|sk-ant-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|github_pat_[A-Za-z0-9_]{40,}|AIza[0-9A-Za-z_-]{35}|-----BEGIN [A-Z ]*PRIVATE KEY-----|postgres(ql)?://[^:/ ]+:[^@/ ]{6,}@[^ ]*(neon\.tech|render\.com|amazonaws\.com|supabase))'
+if [ -n "$staged" ]; then
+  hits=$(git diff --cached -U0 -- $staged ':!.githooks/pre-commit' ':!regras.md' | grep -E '^\+' | grep -EIn "$pattern" || true)
+  if [ -n "$hits" ]; then
+    echo "BLOQUEADO: possível segredo no diff:"; echo "$hits" | cut -c1-160; fail=1
+  fi
+fi
+
+if [ "$fail" -ne 0 ]; then
+  echo "Remova com: git restore --staged <arquivo>. Segredos vão no .env (local) ou no painel do Render."
+  exit 1
+fi

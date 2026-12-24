@@ -1,0 +1,18 @@
+# Postgres apenas para desenvolvimento local. Credenciais aqui são locais e descartáveis.
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: dica
+      POSTGRES_PASSWORD: dica
+      POSTGRES_DB: dica
+    ports:
+      - "127.0.0.1:5437:5432"
+    volumes:
+      - dica_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dica"]
+      interval: 5s
+      retries: 10
+volumes:
+  dica_pgdata:

@@ -1,0 +1,65 @@
+{% load static %}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dica a Dica</title>
+  <meta name="description" content="Adivinhe a pessoa, o lugar ou a coisa com o menor número de dicas.">
+  <meta name="theme-color" content="#1d1b4b">
+  <link rel="manifest" href="{% static 'game/manifest.webmanifest' %}">
+  <link rel="icon" href="{% static 'game/icons/icon.svg' %}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{% static 'game/icons/icon-192.png' %}">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Dica a Dica">
+  <link rel="stylesheet" href="{% static 'game/style.css' %}">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1>Dica <span>a</span> Dica</h1>
+      <div class="total" title="Pontuação total neste aparelho">⭐ <strong id="total">0</strong></div>
+    </header>
+
+    <section id="screen-start" class="screen">
+      <p class="lead">Leia as dicas e descubra quem, onde ou o quê. Quanto menos dicas você usar, mais pontos ganha.</p>
+      <h2>Escolha uma categoria</h2>
+      <div id="categories" class="categories"></div>
+    </section>
+
+    <section id="screen-game" class="screen" hidden>
+      <div class="meta">
+        <span id="game-category" class="chip"></span>
+        <span class="chip">Vale <strong id="potential">0</strong> pts</span>
+        <span class="chip" id="lives"></span>
+      </div>
+      <ol id="clues" class="clues" aria-live="polite"></ol>
+      <p id="clue-progress" class="muted"></p>
+
+      <form id="guess-form" class="guess" autocomplete="off">
+        <input id="guess-input" name="answer" maxlength="120" placeholder="Quem / onde / o que é?" aria-label="Seu palpite" required>
+        <button type="submit" class="primary">Chutar</button>
+      </form>
+      <p id="feedback" class="feedback" role="status"></p>
+
+      <div class="actions">
+        <button id="btn-clue" type="button">Mais uma dica</button>
+        <button id="btn-give-up" type="button" class="ghost">Desistir</button>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen" hidden>
+      <div id="result-emoji" class="big-emoji"></div>
+      <h2 id="result-title"></h2>
+      <p class="muted">A resposta era</p>
+      <p id="result-answer" class="answer"></p>
+      <p id="result-score" class="score"></p>
+      <div class="actions">
+        <button id="btn-again" type="button" class="primary">Jogar de novo</button>
+        <button id="btn-menu" type="button" class="ghost">Trocar categoria</button>
+      </div>
+    </section>
+  </main>
+  <script src="{% static 'game/app.js' %}" defer></script>
+</body>
+</html>
