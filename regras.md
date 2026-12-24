@@ -57,7 +57,7 @@ O MVP precisa continuar rodando **sem custo**. Antes de adicionar serviço ou de
 | Web (Django) | Render, plano *Free* | dorme após ~15 min sem acesso; a primeira visita leva ~30–60 s |
 | Banco | Neon, plano *Free* | 0,5 GB de armazenamento; suspende quando ocioso |
 | Android/iOS | PWA ("Adicionar à tela inicial") | lojas custam: Google Play US$ 25 uma vez; Apple US$ 99/ano |
-| CI | GitHub Actions | gratuito para repositório público; cota mensal para privado |
+| CI | GitHub Actions | repositório privado: 2.000 min/mês grátis (a CI usa ~1 min por push) |
 
 ## 5. Conteúdo do jogo
 
